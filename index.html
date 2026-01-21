@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kids Worksheet Bundle - Instant Download</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        :root {
+            --primary: #4f46e5;
+            --primary-dark: #4338ca;
+            --secondary: #10b981;
+            --accent: #f59e0b;
+            --text: #1f2937;
+            --light-bg: #f9fafb;
+            --white: #ffffff;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+        
+        body {
+            color: var(--text);
+            line-height: 1.6;
+            background-color: var(--light-bg);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .logo img{
+            width: 75px;
+            height: 100%;
+            max-width: 100%;
+            display: block;
+        }
+        
+        section {
+            padding: 60px 0;
+        }
+        
+        h1, h2, h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            line-height: 1.2;
+        }
+        
+        h2 {
+            font-size: 2.2rem;
+            text-align: center;
+            margin-bottom: 2.5rem;
+        }
+        
+        h3 {
+            font-size: 1.5rem;
+        }
+        
+        p {
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+        
+        /* Header & Hero */
+        header {
+            background: linear-gradient(135deg, #ffffff 0%, var(--primary-dark) 100%);;
+            color: white;
+            padding: 5px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: var(--shadow);
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .logo i {
+            color: var(--accent);
+        }
+        
+        .hero {
+            background: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)), 
+                        url('https://images.unsplash.com/photo-1501504905252-473c47e087f8?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .price-display {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .original-price {
+            font-size: 1.8rem;
+            text-decoration: line-through;
+            color: #6b7280;
+        }
+        
+        .current-price {
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: var(--secondary);
+        }
+        
+        .currency {
+            font-size: 2rem;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: var(--secondary);
+            color: white;
+            padding: 16px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            box-shadow: var(--shadow);
+        }
+        
+        .btn:hover {
+            background: #0da271;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        .btn-large {
+            padding: 18px 50px;
+            font-size: 1.4rem;
+        }
+        
+        .offer-badge {
+            display: inline-block;
+            background: #ef4444;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-weight: 700;
+            margin-top: 20px;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        
+        /* What's Included Section */
+        .included-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .included-card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s ease;
+        }
+        
+        .included-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .included-card i {
+            font-size: 3rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        
+        /* Benefits Section */
+        .benefits {
+            background-color: #eef2ff;
+        }
+
+        section.benefits h2 {
+            margin: 0;
+        }
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        
+        .benefit-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+        }
+        
+        .benefit-item i {
+            color: var(--secondary);
+            font-size: 1.8rem;
+            margin-top: 5px;
+        }
+        
+        /* Sample Preview */
+        .preview-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+        
+        .preview-item {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s ease;
+        }
+        
+        .preview-item:hover {
+            transform: scale(1.03);
+        }
+        
+        .preview-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+        
+        /* Pricing Section */
+        .pricing-cards {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+        
+        .pricing-card {
+            background: var(--white);
+            border-radius: 15px;
+            padding: 40px 30px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            flex: 1;
+            min-width: 300px;
+            max-width: 400px;
+            border: 3px solid transparent;
+            transition: all 0.3s ease;
+        }
+        
+        .pricing-card.featured {
+            border-color: var(--accent);
+            transform: scale(1.05);
+            position: relative;
+        }
+        
+        .featured-badge {
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--accent);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-weight: 700;
+        }
+        
+        .pricing-card h3 {
+            margin-bottom: 20px;
+        }
+        
+        .pricing-card .price {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--secondary);
+            margin-bottom: 20px;
+        }
+        
+        .pricing-features {
+            list-style: none;
+            margin-bottom: 30px;
+            text-align: left;
+        }
+        
+        .pricing-features li {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .pricing-features li i {
+            color: var(--secondary);
+            margin-right: 10px;
+        }
+        
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: white;
+            text-align: center;
+        }
+        
+        .cta-section h2 {
+            color: white;
+        }
+        
+        .cta-section .btn {
+            background: var(--accent);
+            margin-top: 30px;
+        }
+        
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, #ffffff 0%, var(--primary-dark) 100%);;
+            color: #000000;
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        footer .logo img {
+            width: 100px;
+            height: 100%;
+            max-width: 100%;
+            display: block;
+            margin: 0 auto;
+            margin-bottom: 5px;
+        }
+
+        footer a{
+            color: #000000 !important;
+        }
+        
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+        
+        .footer-section {
+            flex: 1;
+            min-width: 250px;
+        }
+        
+        .footer-section h3 {
+            color: white;
+            margin-bottom: 20px;
+        }
+        
+        .copyright {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #374151;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            h2 {
+                font-size: 1.8rem;
+            }
+            
+            .price-display {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            .pricing-card.featured {
+                transform: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <img src="./img/spaceece_logo.png" alt="spaceece logo">
+            </div>
+            <div class="tagline">
+                <span style="color: var(--accent); font-weight: 700;">40,000+ Worksheets</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>SpacECE Kids Worksheet Bundle</h1>
+            <p style="font-size: 1.3rem; margin-bottom: 30px;">Instant access to 40,000+ expertly designed worksheets by SpacECE
+for early childhood learning (Ages 3–10).</p>
+            
+            <div class="price-display">
+                <div class="original-price">₹199</div>
+                <div class="current-price">
+                    <span class="currency">₹</span>99
+                </div>
+                <div class="offer-badge">LIMITED TIME OFFER</div>
+            </div>
+            
+            <a href="#pricing" class="btn btn-large">
+                <i class="fas fa-bolt"></i> Get Worksheets by SpacECE
+            </a>
+            
+            <p style="margin-top: 20px;"><i class="fas fa-shield-alt"></i> Secure Payment • 30-Day Money Back Guarantee</p>
+        </div>
+    </section>
+
+    <!-- What's Included Section -->
+    <section id="included">
+        <div class="container">
+            <h2>What's Included in the Bundle</h2>
+            <div class="included-grid">
+                <div class="included-card">
+                    <i class="fas fa-calculator"></i>
+                    <h3>Math Worksheets</h3>
+                    <p>Counting, addition, subtraction, multiplication, division, shapes, patterns and more!</p>
+                </div>
+                
+                <div class="included-card">
+                    <i class="fas fa-book-open"></i>
+                    <h3>English Worksheets</h3>
+                    <p>Alphabet, phonics, reading comprehension, vocabulary, grammar, writing practice.</p>
+                </div>
+                
+                <div class="included-card">
+                    <i class="fas fa-globe-asia"></i>
+                    <h3>General Knowledge</h3>
+                    <p>Animals, plants, science, geography, Indian culture, festivals, and environmental studies.</p>
+                </div>
+                
+                <div class="included-card">
+                    <i class="fas fa-puzzle-piece"></i>
+                    <h3>Fun Activities</h3>
+                    <p>Coloring pages, mazes, puzzles, dot-to-dot, matching games, and creative crafts.</p>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 40px;">
+                <h3>Perfect for Ages 3-10 Years</h3>
+                <p>Progressive difficulty levels from preschool to elementary grade</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits">
+        <div class="container">
+            <h2>Why Choose Our Worksheet Bundle?</h2>
+            <p style="font-size: 1.3rem; margin-bottom: 50px; text-align: center;">Designed by early learning experts at SpacECE
+for early childhood learning (Ages 3–10).</p>
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <i class="fas fa-print"></i>
+                    <div>
+                        <h3>Printable PDFs</h3>
+                        <p>High-quality, instantly downloadable PDF worksheets. Print as many copies as you need!</p>
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <i class="fas fa-bolt"></i>
+                    <div>
+                        <h3>Instant Access</h3>
+                        <p>Get immediate download access after purchase. No waiting, start learning right away!</p>
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <i class="fas fa-rupee-sign"></i>
+                    <div>
+                        <h3>Incredible Value</h3>
+                        <p>40,000+ worksheets for less than ₹0.002 per worksheet! Unbeatable affordable pricing.</p>
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <i class="fas fa-infinity"></i>
+                    <div>
+                        <h3>Lifetime Updates</h3>
+                        <p>Receive new worksheet additions and updates at no extra cost. Growing collection!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sample Preview Section -->
+    <section id="preview">
+        <div class="container">
+            <h2>Sample Worksheets Preview</h2>
+            <div class="preview-grid">
+                <div class="preview-item">
+                    <img src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Math Worksheet Sample">
+                </div>
+                <div class="preview-item">
+                    <img src="https://images.unsplash.com/photo-1580584126903-c17d41830450?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="English Worksheet Sample">
+                </div>
+                <div class="preview-item">
+                    <img src="https://images.unsplash.com/photo-1546410531-bb4caa6b424d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Activity Worksheet Sample">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing & Offer Section -->
+    <section id="pricing">
+        <div class="container">
+            <h2>Choose Your Worksheet Bundle</h2>
+            <div class="pricing-cards">
+                <div class="pricing-card">
+                    <h3>Basic Bundle</h3>
+                    <div class="price">₹99</div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> 20,000+ Worksheets</li>
+                        <li><i class="fas fa-check"></i> Maths & English Only</li>
+                        <li><i class="fas fa-check"></i> Printable PDF Format</li>
+                        <li><i class="fas fa-check"></i> Ages 3-8 Years</li>
+                        <li><i class="fas fa-check"></i> Instant Access</li>
+                    </ul>
+                    <a href="#" class="btn">Buy from SpacECE </a>
+                </div>
+                
+                <div class="pricing-card featured">
+                    <div class="featured-badge">MOST POPULAR</div>
+                    <h3>Mega Bundle</h3>
+                    <div class="price">₹199</div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> 40,000+ Worksheets</li>
+                        <li><i class="fas fa-check"></i> All Subjects (Maths, English, GK, Activities)</li>
+                        <li><i class="fas fa-check"></i> Printable PDF Format</li>
+                        <li><i class="fas fa-check"></i> Ages 3-10 Years</li>
+                        <li><i class="fas fa-check"></i> Indian Themes & Festivals</li>
+                        <li><i class="fas fa-check"></i> Lifetime Updates</li>
+                        <li><i class="fas fa-check"></i> Bonus: Parent's Guide</li>
+                    </ul>
+                    <a href="#" class="btn">Buy from SpacECE</a>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 40px;">
+                <div class="offer-badge" style="background: var(--primary);">30-DAY MONEY BACK GUARANTEE</div>
+                <p style="margin-top: 20px;">If you're not completely satisfied, we'll refund your money. No questions asked.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Start Learning with SpacECE Worksheets</h2>
+            <p style="font-size: 1.2rem; max-width: 700px; margin: 0 auto;">Join thousands of parents and teachers who are using our worksheets to make learning fun and effective for kids.</p>
+            
+            <div class="price-display" style="color: white; margin: 30px 0;">
+                <div style="text-decoration: line-through; font-size: 1.5rem;">₹199</div>
+                <div style="font-size: 3rem; font-weight: 800; color: var(--accent);">₹99</div>
+            </div>
+            
+            <a href="#" class="btn btn-large">
+                <i class="fas fa-lock"></i> Get Started with SpacECE
+            </a>
+            
+            <p style="margin-top: 30px;">
+                <i class="fas fa-credit-card"></i> Pay with Credit/Debit Card, UPI, NetBanking
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <img src="./img/spaceece_logo.png" alt="">
+                    </div>
+                    <p>SpacECE creates engaging learning resources
+for children aged 3–10 years.
+</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p><i class="fas fa-envelope"></i> support@spacece.in</p>
+                    <p><i class="fas fa-phone"></i> +91 90963 05648</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Legal</h3>
+                    <p><a href="#" style="color: #9ca3af;">Terms of Service</a></p>
+                    <p><a href="#" style="color: #9ca3af;">Privacy Policy</a></p>
+                    <p><a href="#" style="color: #9ca3af;">Refund Policy</a></p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy;  2026 SpacECE. All rights reserved. </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple JavaScript for smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Add simple counter animation for worksheet count
+        document.addEventListener('DOMContentLoaded', function() {
+            const worksheetCount = document.querySelector('.tagline span');
+            if(worksheetCount) {
+                // Animation for the count
+                worksheetCount.style.display = 'inline-block';
+                worksheetCount.style.animation = 'pulse 2s infinite';
+            }
+            
+            // Update year in footer
+            const yearSpan = document.querySelector('.copyright p');
+            if(yearSpan) {
+                yearSpan.innerHTML = yearSpan.innerHTML.replace('2023', new Date().getFullYear());
+            }
+        });
+    </script>
+</body>
+</html>
